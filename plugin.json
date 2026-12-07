@@ -12,7 +12,7 @@
   },
   "homepage": "https://lawgi.tech/en/connector/",
   "repository": "https://github.com/MaitreJV/lawgiskill-antigravity-plugin",
-  "license": "CC-BY-NC-4.0",
+  "license": "Apache-2.0",
   "keywords": [
     "legal",
     "law",

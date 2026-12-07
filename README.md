@@ -45,5 +45,5 @@ Publisher: Online Solution Attorney SRL (LawgiSkill), Brussels, Belgium.
 
 ## License
 
-Plugin files: CC BY-NC 4.0 (see `LICENSE`). The LawgiSkill name and logo are not covered by that
-license; all rights reserved.
+Plugin files: Apache License 2.0 (see `LICENSE`). As section 6 of that license states, it grants
+no right to use the LawgiSkill name or logo; all rights reserved.
