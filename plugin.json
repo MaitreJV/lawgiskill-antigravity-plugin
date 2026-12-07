@@ -1,0 +1,34 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lawgiskill",
+  "displayName": "LawgiSkill",
+  "description": "Official Belgian, French, Luxembourg and EU legislation, case law, tax doctrine and company registers, with links to the source.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Online Solution Attorney SRL (LawgiSkill)",
+    "email": "hello@lawgi.tech",
+    "url": "https://lawgi.tech/en/"
+  },
+  "homepage": "https://lawgi.tech/en/connector/",
+  "repository": "https://github.com/MaitreJV/lawgiskill-antigravity-plugin",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "legal",
+    "law",
+    "case law",
+    "legislation",
+    "tax",
+    "company register",
+    "Belgium",
+    "France",
+    "Luxembourg",
+    "EUR-Lex",
+    "GDPR"
+  ],
+  "suggestedPrompts": [
+    "Identify the Belgian company with enterprise number 0437.910.359 and list its latest Belgian Official Gazette publications.",
+    "Find the French company with SIREN 327 733 184 and show its recent BODACC announcements.",
+    "Give me the text of Article 5(1) GDPR from EUR-Lex with a link to the official publication."
+  ]
+}
